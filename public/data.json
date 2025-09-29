@@ -1,0 +1,67 @@
+{
+  "cards": [
+    {
+      "id": "1",
+      "title": "HTML آموزش ",
+      "imageUrl": "https://www.twistedbrackets.com/content/images/size/w1200/2022/12/html.png",
+      "author": "محمدخانی",
+      "description": "HTML ساختار صفحات وب را ایجاد می‌کند، مثل اسکلت یک ساختمان."
+    },
+    {
+      "id": "2",
+      "title": "CSS آموزش ",
+      "imageUrl": "https://colorlib.com/wp/wp-content/uploads/sites/2/creative-css3-tutorials-2.jpg",
+      "author": "محمدخانی",
+      "description": "CSS ظاهر و استایل صفحات وب را طراحی می‌کند، مثل رنگ، فونت، فاصله و چیدمان."
+    },
+    {
+      "id": "3",
+      "title": "JavaScript آموزش JaaScript",
+      "imageUrl": "https://techvccloud.mediacdn.vn/2018/11/23/js-15429579443112042672363-crop-1542957949936317424252.png",
+      "author": "محمدخانی",
+      "description": "JavaScript صفحات وب را پویا و تعاملی می‌کند، مثل پاسخ به کلیک کاربر یا دریافت اطلاعات."
+    },
+    {
+      "id": "4",
+      "title": "React آموزش ",
+      "imageUrl": "https://maktabkhooneh.org/mag/wp-content/uploads/2019/07/react-js-image.png",
+      "author": "محمدخانی",
+      "description": "React یک کتابخانه از جاوااسکریپت است برای ساخت رابط کاربری حرفه‌ای و سریع."
+    },
+    {
+      "id": "5",
+      "title": "Bootstrap آموزش ",
+      "imageUrl": "https://localo.com/assets/img/definitions/what-is-bootstrap.webp",
+      "author": "محمدخانی",
+      "description": "Bootstrap مجموعه‌ای از کدهای آماده CSS و JS است برای طراحی سریع صفحات ریسپانسیو."
+    },
+    {
+      "id": "6",
+      "title": "Python آموزش ",
+      "imageUrl": "https://www.actuia.com/storage/uploads/2022/01/logopython.png",
+      "author": "محمدخانی",
+      "description": "Python یک زبان ساده و قدرتمند است که در زمینه‌های وب، داده‌کاوی، اتوماسیون و هوش مصنوعی استفاده می‌شود."
+    },
+    {
+      "id": "7",
+      "title": "TypeScript آموزش ",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D5612AQF1X3R7A10-GA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1696269587807?e=2147483647&v=beta&t=xS6WREABkDCK9wwUt5nxnBrwyTEURXNb-hXLbFoQfkM",
+      "author": "محمدخانی",
+      "description": "TypeScript نسخه‌ای توسعه‌یافته از JavaScript است که تایپ‌گذاری ایستا دارد و خطاهای زمان کدنویسی را کاهش می‌دهد."
+    },
+    {
+      "id": "8",
+      "title": "SQL آموزش ",
+      "imageUrl": "https://media.geeksforgeeks.org/wp-content/uploads/20240320150923/SQL-Tutorial.png",
+      "author": "محمدخانی",
+      "description": "SQL زبانی است برای مدیریت و دسترسی به داده‌ها در پایگاه‌داده‌ها مثل MySQL و PostgreSQL."
+    },
+    {
+      "id": "9",
+      "title": "next اموزش  ",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXqZRg7aJcCVNeA-YoHlNZeVdTSH7mP5fFwQ&s",
+      "author": "خانی",
+      "description": "نکست یه فریمورک مبتنی بر ری‌اکت هست که امروزه تو بازار کار یکی از مهم‌ترین تکنولوژی‌ها برای توسعه دهنده های ری‌اکت به حساب میاد. نکست رو میشه مکمل ری‌اکت دونست."
+    }
+  ]
+}
